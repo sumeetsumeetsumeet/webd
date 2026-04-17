@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumeet Gill - Portfolio</title>
+    <meta name="description" content="Personal portfolio and resume of Sumeet Gill.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22 font-family=%22Outfit, sans-serif%22 font-weight=%22bold%22 fill=%22%23d79921%22>SG</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <div class="background-elements">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <nav class="navbar glass-nav">
+        <div class="nav-content">
+            <a href="#" class="logo">SG<span class="highlight">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="hover-link">About</a></li>
+                <li><a href="#education" class="hover-link">Education</a></li>
+                <li><a href="#scores" class="hover-link">Scores</a></li>
+                <li><a href="#projects" class="hover-link">Projects</a></li>
+                <li><a href="#skills" class="hover-link">Skills</a></li>
+                <li>
+                    <button id="theme-toggle" class="hover-link theme-btn" aria-label="Toggle Theme" style="background: none; border: none; color: var(--text-secondary); font-size: 1.2rem; cursor: pointer;">
+                        <i class="fas fa-sun"></i>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero" class="section hero">
+            <div class="hero-content glass-panel hidden">
+                <p class="greeting">Hello, I'm</p>
+                <h1 class="name">Sumeet <span class="highlight">Gill</span></h1>
+                <p class="location"><i class="fas fa-map-marker-alt"></i> Ludhiana, Punjab</p>
+                <p class="tagline">Electrical and Electronics Engineering Student at NIT Jalandhar</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn primary hover-link">View Projects</a>
+                </div>
+                <div class="social-links" style="margin-top: 2rem; display: flex; gap: 1.5rem; font-size: 1.8rem;">
+                    <a href="https://www.linkedin.com/in/sumeet-gill-34b383205/" target="_blank" class="hover-link" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'"></i></a>
+                    <a href="https://github.com/sumeetsumeetsumeet" target="_blank" class="hover-link" aria-label="GitHub"><i class="fab fa-github" style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="section">
+            <h2 class="section-title hidden">Education <span class="highlight">.</span></h2>
+            <div class="timeline">
+                <div class="timeline-item glass-panel hidden">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Dr. B. R. Ambedkar National Institute of Technology (NIT), Jalandhar</h3>
+                        <h4 class="highlight">Bachelor of Technology (B.Tech), Electrical and Electronics Engineering</h4>
+                        <p class="date"><i class="far fa-calendar-alt"></i> 2025 – 2029</p>
+                        <p class="grade">Semester 1 CGPA: <strong>8.29</strong></p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item glass-panel hidden">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Goodearth Convent School, Siahar</h3>
+                        <h4 class="highlight">All India Senior School Certificate Examination (AISSCE)</h4>
+                        <p class="date"><i class="far fa-calendar-alt"></i> 2024 – 2025</p>
+                        <p class="grade">Grade: <strong>91.2%</strong></p>
+                    </div>
+                </div>
+
+                <div class="timeline-item glass-panel hidden">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>BCM Arya Model Sr. Sec. School, Shastri Nagar, Ludhiana</h3>
+                        <h4 class="highlight">Matriculation</h4>
+                        <p class="date"><i class="far fa-calendar-alt"></i> 2022 – 2023</p>
+                        <p class="grade">Grade: <strong>97.4%</strong></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="scores" class="section">
+            <h2 class="section-title hidden">Standardized Tests <span class="highlight">.</span></h2>
+            <div class="cards-grid">
+                <div class="card glass-panel hidden">
+                    <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>JEE Advanced</h3>
+                    <p class="highlight text-large">AIR 17474</p>
+                    <p class="date"><i class="far fa-calendar-alt"></i> May 2025</p>
+                </div>
+                <div class="card glass-panel hidden">
+                    <div class="card-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>JEE Mains</h3>
+                    <p class="highlight text-large">97.84%ile</p>
+                    <p class="date"><i class="far fa-calendar-alt"></i> Jan 2025</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <h2 class="section-title hidden">Projects <span class="highlight">.</span></h2>
+            <div class="projects-grid">
+                <div class="project-card glass-panel hidden">
+                    <div class="project-header">
+                        <h3>Nanny</h3>
+                        <span class="date"><i class="far fa-calendar-alt"></i> 2021 – 2022</span>
+                    </div>
+                    <p class="project-location"><i class="fas fa-map-marker-alt"></i> BCM Arya Model Sr. Sec. School, Ludhiana</p>
+                    <ul class="project-details">
+                        <li>Developed a loosely assembled system designed to remotely control a PC via Discord.</li>
+                        <li>Implemented essential security functions to prevent unauthorized or unintended access to the computer system.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <h2 class="section-title hidden">Volunteering & Certifications <span class="highlight">.</span></h2>
+            <div class="cards-grid">
+                <div class="card glass-panel hidden">
+                    <div class="card-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h3>Student Volunteer</h3>
+                    <h4 class="highlight">National Service Scheme (NSS)</h4>
+                    <p class="date"><i class="far fa-calendar-alt"></i> Sep 2025 – Dec 2025</p>
+                    <p>Engaged in social services and community outreach programs through the institute's NSS chapter.</p>
+                </div>
+                <div class="card glass-panel hidden">
+                    <div class="card-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Chitra Bhushan (3rd Year)</h3>
+                    <h4 class="highlight">Pracheen Kala Kendra, India</h4>
+                    <p class="date"><i class="far fa-calendar-alt"></i> Issued: Jan 2020</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <h2 class="section-title hidden">Skills <span class="highlight">.</span></h2>
+            <div class="skills-container">
+                <div class="skills-category glass-panel hidden">
+                    <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
+                    <div class="skills-tags">
+                        <span class="tag">C</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">Data Structures & Algorithms</span>
+                    </div>
+                </div>
+                <div class="skills-category glass-panel hidden">
+                    <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                    <div class="skills-tags">
+                        <span class="tag">Effective Communication</span>
+                        <span class="tag">Problem-Solving</span>
+                        <span class="tag">Team Collaboration</span>
+                        <span class="tag">Time Management</span>
+                        <span class="tag">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="glass-panel">
+        <div class="footer-socials" style="margin-bottom: 1rem; display: flex; justify-content: center; gap: 1.5rem; font-size: 1.5rem;">
+            <a href="https://www.linkedin.com/in/sumeet-gill-34b383205/" target="_blank" class="hover-link" aria-label="LinkedIn"><i class="fab fa-linkedin" style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'"></i></a>
+            <a href="https://github.com/sumeetsumeetsumeet" target="_blank" class="hover-link" aria-label="GitHub"><i class="fab fa-github" style="color: var(--text-secondary); transition: color 0.3s;" onmouseover="this.style.color='var(--accent-color)'" onmouseout="this.style.color='var(--text-secondary)'"></i></a>
+        </div>
+        <p>&copy; 2026 Sumeet Gill. Built with <i class="fas fa-heart highlight"></i></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
